@@ -1,0 +1,29 @@
+services:
+  app:
+    environment:
+      QUAY_PROVIDER: test-services
+  mailpit:
+    image: axllent/mailpit:v1.27
+    ports: ["127.0.0.1:8025:8025"]
+  gitea:
+    image: gitea/gitea:1.24.7
+    environment:
+      GITEA__security__INSTALL_LOCK: "true"
+      GITEA__database__DB_TYPE: sqlite3
+      GITEA__server__ROOT_URL: http://gitea:3000/
+      GITEA__service__DISABLE_REGISTRATION: "true"
+    volumes: [quay-gitea:/data]
+    ports: ["127.0.0.1:3000:3000"]
+  worker:
+    environment:
+      QUAY_PROVIDER: test-services
+      MAILPIT_HOST: mailpit
+      MAILPIT_URL: http://mailpit:8025
+      GITEA_URL: http://gitea:3000
+      GITEA_REPO: desk-test/underwriting
+      GITEA_ISSUE: "1"
+      GITEA_TEST_PASSWORD: local-test-only-6xk3
+      INTEGRATION_TENANT: harbour
+volumes:
+  quay-gitea: {}
+
