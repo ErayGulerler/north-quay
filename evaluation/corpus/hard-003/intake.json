@@ -1,0 +1,1 @@
+{"case": "hard-003", "campus": "Birch Transit", "template": "Drawdown", "asset_map": {"hard-003-01": "A", "hard-003-02": "B"}, "events": [{"file": "programme.xlsx", "kind": "schedule", "scope": "campus", "version": 4, "effective": "2028-01-01"}, {"file": "E02.pdf", "kind": "rider", "scope": "A", "version": 2, "effective": "2026-01-01", "index": true}]}

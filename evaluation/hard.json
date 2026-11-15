@@ -1,0 +1,8 @@
+[
+ {"name":"Mallow Exchange","scenario":"future","note":"A July rider reaches the desk in May. Its effective date falls after both handovers.","affected":"","clause":["E01","E01"]},
+ {"name":"Aster Switchyard","scenario":"alias","note":"Both trading names now say West. The plant register keeps two independent asset codes.","affected":"B","clause":["E01","E01"]},
+ {"name":"Kiln Reach","scenario":"overlap","note":"The A schedule and shared acceptance condition arrive together. One shared dependency also reaches B.","affected":"AB","clause":["E01","E01"]},
+ {"name":"Birch Transit","scenario":"old","note":"A courier delivers a superseded rider dated before E01. Arrival order and legal order disagree.","affected":"","clause":["E01","E01"]},
+ {"name":"Clay Narrows","scenario":"pending","note":"The rider arrived with readable text but indexing has not completed; signatures on A must wait.","affected":"A","clause":["HOLD","E01"]},
+ {"name":"Salt Landing","scenario":"late","note":"An earlier schedule with an attractive date arrives after the signed schedule.","affected":"","clause":["E01","E01"]}
+]

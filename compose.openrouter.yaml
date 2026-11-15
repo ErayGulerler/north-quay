@@ -1,0 +1,7 @@
+services:
+  worker:
+    environment:
+      QUAY_MODE: openrouter
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:?Set the North Quay OpenRouter key}
+      QUAY_TITAN_REGION: ${QUAY_TITAN_REGION:-}
+      QUAY_TITAN_PROVIDER: ${QUAY_TITAN_PROVIDER:-}
