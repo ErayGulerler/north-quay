@@ -1,0 +1,13 @@
+services:
+  worker:
+    environment:
+      QUAY_MODE: bedrock
+      AWS_PROFILE: ${AWS_PROFILE:-default}
+      AWS_CONFIG_FILE: /credentials/config
+      AWS_SHARED_CREDENTIALS_FILE: /credentials/credentials
+    volumes:
+      - ${AWS_CONFIG_DIR:?Set AWS_CONFIG_DIR to a credential directory}:/credentials:ro
+  app:
+    environment:
+      QUAY_MODE: bedrock
+

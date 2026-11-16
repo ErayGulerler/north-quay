@@ -1,0 +1,1 @@
+{"case": "hard-002", "campus": "Kiln Reach", "template": "Facility dates", "asset_map": {"hard-002-01": "A", "hard-002-02": "B"}, "events": [{"file": "programme.xlsx", "kind": "schedule", "scope": "campus", "version": 4, "effective": "2028-01-01"}, {"file": "condition.pdf", "kind": "condition", "scope": "campus", "version": 2, "effective": "2028-01-02"}]}

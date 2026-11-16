@@ -1,0 +1,8 @@
+services:
+  app:
+    environment:
+      QUAY_FIXTURE_STAGE: original
+  worker:
+    environment:
+      QUAY_FIXTURE_STAGE: original
+

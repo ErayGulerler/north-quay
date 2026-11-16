@@ -1,0 +1,1 @@
+{"case": "holdout-082", "campus": "Moor Green", "template": "Service gates", "asset_map": {"holdout-082-01": "A", "holdout-082-02": "B"}, "events": [{"file": "programme.xlsx", "kind": "schedule", "scope": "campus", "version": 4, "effective": "2028-01-01"}, {"file": "E02.pdf", "kind": "rider", "scope": "campus", "version": 2, "effective": "2040-01-01", "index": true}]}
