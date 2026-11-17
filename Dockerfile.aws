@@ -1,0 +1,6 @@
+ARG BASE_IMAGE=north-quay-app:latest
+FROM ${BASE_IMAGE}
+USER root
+RUN apt-get update && apt-get install -y --no-install-recommends openssl ca-certificates && rm -rf /var/lib/apt/lists/* && python -c "import urllib.request; urllib.request.urlretrieve('https://truststore.pki.rds.amazonaws.com/global/global-bundle.pem','/app/rds.pem')"
+USER quay
+
