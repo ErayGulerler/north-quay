@@ -1,0 +1,1 @@
+{"case": "holdout-019", "campus": "Ferry Basin", "template": "Service gates", "asset_map": {"holdout-019-01": "A", "holdout-019-02": "B"}, "events": [{"file": "programme.xlsx", "kind": "schedule", "scope": "campus", "version": 4, "effective": "2028-01-01"}, {"file": "E02.pdf", "kind": "rider", "scope": "A", "version": 2, "effective": "2026-01-01", "index": true}]}
