@@ -1,0 +1,1 @@
+{"case": "hard-000", "campus": "Mallow Exchange", "template": "Drawdown", "asset_map": {"hard-000-01": "A", "hard-000-02": "B"}, "events": [{"file": "programme.xlsx", "kind": "schedule", "scope": "campus", "version": 4, "effective": "2028-01-01"}, {"file": "E02.pdf", "kind": "rider", "scope": "campus", "version": 2, "effective": "2040-01-01", "index": true}]}
