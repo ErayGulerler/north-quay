@@ -1,0 +1,1 @@
+{"case": "holdout-069", "campus": "Nacre Yard", "template": "Drawdown", "asset_map": {"holdout-069-01": "A", "holdout-069-02": "B"}, "events": [{"file": "programme.xlsx", "kind": "schedule", "scope": "campus", "version": 4, "effective": "2028-01-01"}, {"file": "programme.xlsx", "kind": "schedule", "scope": "campus", "version": 4, "effective": "2028-01-01"}]}

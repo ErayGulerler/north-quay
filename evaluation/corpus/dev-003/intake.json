@@ -1,0 +1,1 @@
+{"case": "dev-003", "campus": "Development campus 3", "template": "Milestones", "asset_map": {"dev-003-01": "A", "dev-003-02": "B"}, "events": [{"file": "programme.xlsx", "kind": "schedule", "scope": "campus", "version": 4, "effective": "2028-01-01"}, {"file": "condition.pdf", "kind": "condition", "scope": "campus", "version": 2, "effective": "2028-01-02"}]}
