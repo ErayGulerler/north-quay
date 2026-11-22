@@ -1,0 +1,1 @@
+{"case": "holdout-119", "campus": "Hazel Gate", "template": "Facility dates", "asset_map": {"holdout-119-01": "A", "holdout-119-02": "B"}, "events": [{"file": "programme.xlsx", "kind": "schedule", "scope": "campus", "version": 4, "effective": "2028-01-01"}, {"file": "condition.pdf", "kind": "condition", "scope": "campus", "version": 2, "effective": "2028-01-02"}]}
