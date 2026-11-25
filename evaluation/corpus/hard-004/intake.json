@@ -1,0 +1,1 @@
+{"case": "hard-004", "campus": "Clay Narrows", "template": "Service gates", "asset_map": {"hard-004-01": "A", "hard-004-02": "B"}, "events": [{"file": "programme.xlsx", "kind": "schedule", "scope": "campus", "version": 4, "effective": "2028-01-01"}, {"file": "E02.pdf", "kind": "rider", "scope": "A", "version": 2, "effective": "2028-01-02", "index": false}]}
