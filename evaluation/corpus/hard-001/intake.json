@@ -1,0 +1,1 @@
+{"case": "hard-001", "campus": "Aster Switchyard", "template": "Service gates", "asset_map": {"hard-001-01": "A", "hard-001-02": "B"}, "events": [{"file": "programme.xlsx", "kind": "schedule", "scope": "campus", "version": 4, "effective": "2028-01-01"}]}
