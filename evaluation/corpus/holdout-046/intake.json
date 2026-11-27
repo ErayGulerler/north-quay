@@ -1,0 +1,1 @@
+{"case": "holdout-046", "campus": "Elder Point", "template": "Service gates", "asset_map": {"holdout-046-01": "A", "holdout-046-02": "B"}, "events": [{"file": "programme.xlsx", "kind": "schedule", "scope": "campus", "version": 4, "effective": "2028-01-01"}]}

@@ -1,0 +1,1 @@
+{"scenario": "old", "split": "dev", "labels": {"A": {"reopen": false, "missing": false, "clause": "E01", "schedule": "programme.xlsx#Milestones!C3", "clause_cite": "E01.pdf#Page 1"}, "B": {"reopen": false, "missing": false, "clause": "E01", "schedule": "programme.xlsx#Milestones!C2", "clause_cite": "E01.pdf#Page 1"}}, "origin": "synthetic generator", "independent_review": false}

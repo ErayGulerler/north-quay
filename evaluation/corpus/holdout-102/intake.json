@@ -1,0 +1,1 @@
+{"case": "holdout-102", "campus": "Elder Lock", "template": "Drawdown", "asset_map": {"holdout-102-01": "A", "holdout-102-02": "B"}, "events": [{"file": "programme.xlsx", "kind": "schedule", "scope": "campus", "version": 4, "effective": "2028-01-01"}]}
