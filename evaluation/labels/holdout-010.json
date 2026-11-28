@@ -1,0 +1,1 @@
+{"scenario": "pending", "split": "holdout", "labels": {"A": {"reopen": true, "missing": true, "clause": "HOLD", "schedule": "programme.xlsx#Service gates!A2", "clause_cite": null}, "B": {"reopen": false, "missing": false, "clause": "E01", "schedule": "programme.xlsx#Service gates!A3", "clause_cite": "E01.pdf#Page 1"}}, "origin": "synthetic generator", "independent_review": false}
