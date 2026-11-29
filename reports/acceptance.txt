@@ -1,0 +1,35 @@
+test_authority_and_unauthenticated_access (test_acceptance.Desk.test_authority_and_unauthenticated_access) ... ok
+test_case_write_replay (test_acceptance.Desk.test_case_write_replay) ... ok
+test_converse_contract_and_limits (test_acceptance.Desk.test_converse_contract_and_limits) ... ok
+test_correction_survives_worker_and_disputes_source (test_acceptance.Desk.test_correction_survives_worker_and_disputes_source) ... ok
+test_cross_tenant_links_queries_and_writes (test_acceptance.Desk.test_cross_tenant_links_queries_and_writes) ... ok
+test_formatting_does_not_invalidate (test_acceptance.Desk.test_formatting_does_not_invalidate) ... ok
+test_historical_and_current_wording (test_acceptance.Desk.test_historical_and_current_wording) ... ok
+test_mail_crash_and_duplicate_delivery (test_acceptance.Desk.test_mail_crash_and_duplicate_delivery) ... ok
+test_match_reason_and_broker_reply (test_acceptance.Desk.test_match_reason_and_broker_reply) ... ok
+test_negative_reconciliation_no_resend (test_acceptance.Desk.test_negative_reconciliation_no_resend) ... ok
+test_original_bytes_immutable (test_acceptance.Desk.test_original_bytes_immutable) ... ok
+test_referral_not_coverage_confirmation (test_acceptance.Desk.test_referral_not_coverage_confirmation) ... ok
+test_replay_queue_and_message (test_acceptance.Desk.test_replay_queue_and_message) ... ok
+test_scoped_schedule_and_lender (test_acceptance.Desk.test_scoped_schedule_and_lender) ... ok
+test_shared_condition_reopens_both (test_acceptance.Desk.test_shared_condition_reopens_both) ... ok
+test_stale_and_concurrent_signatures (test_acceptance.Desk.test_stale_and_concurrent_signatures) ... ok
+test_stale_rejected_and_pending_enforced (test_acceptance.Desk.test_stale_rejected_and_pending_enforced) ... ok
+test_unreadable_scan_and_asset_aliases (test_acceptance.Desk.test_unreadable_scan_and_asset_aliases) ... ok
+test_uploaded_amendment_and_unordered_schedule (test_acceptance.Desk.test_uploaded_amendment_and_unordered_schedule) ... ok
+test_worker_replacement_resumes (test_acceptance.Desk.test_worker_replacement_resumes) ... ok
+test_wrong_version_wrong_building_and_unknown_citations (test_acceptance.Desk.test_wrong_version_wrong_building_and_unknown_citations) ... ok
+test_assignment_routes_original_and_all_attachments_once (test_handoffs.Handoffs.test_assignment_routes_original_and_all_attachments_once) ... ok
+test_automatic_reply_replay_and_unknown_parent (test_handoffs.Handoffs.test_automatic_reply_replay_and_unknown_parent) ... ok
+test_correct_links_do_not_authorize_an_unsupported_coverage_claim (test_handoffs.Handoffs.test_correct_links_do_not_authorize_an_unsupported_coverage_claim) ... ok
+test_embedding_quota_defers_ingestion_without_blocking_worker (test_handoffs.Handoffs.test_embedding_quota_defers_ingestion_without_blocking_worker) ... ok
+test_ingestion_job_completion_and_failure (test_handoffs.Handoffs.test_ingestion_job_completion_and_failure) ... ok
+test_managed_retrieval_rechecks_metadata (test_handoffs.Handoffs.test_managed_retrieval_rechecks_metadata) ... ok
+test_sqs_double_delivery_is_idempotent (test_handoffs.Handoffs.test_sqs_double_delivery_is_idempotent) ... ok
+test_stale_first_signature_is_rejected (test_handoffs.Handoffs.test_stale_first_signature_is_rejected) ... ok
+test_unreadable_is_replaced_with_lineage_and_signature (test_handoffs.Handoffs.test_unreadable_is_replaced_with_lineage_and_signature) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 6.786s
+
+OK

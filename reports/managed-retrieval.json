@@ -1,0 +1,10 @@
+{
+  "region": "us-east-1",
+  "resource_prefix": "nq-check-a3f84be5",
+  "results": {
+    "original_bytes_verified": 5100,
+    "dead_letter_redrive": "passed"
+  },
+  "error": "An error occurred (ValidationException) when calling the StartIngestionJob operation: Knowledge base role arn:aws:iam::REDACTED_ACCOUNT:role/nq-check-a3f84be5-kb is not able to call specified bedrock embedding model arn:aws:bedrock:us-east-1::foundation-model/amazon.titan-embed-text-v2:0: Too many requests, please wait before trying again. (Service: BedrockRuntime, Status Code: 429, Request ID: 23bf8fe5-7252-4c8b-b6bb-be6a70145f15) (SDK Attempt Count: 4)",
+  "teardown": "completed"
+}
